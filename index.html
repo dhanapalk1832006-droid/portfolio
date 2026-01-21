@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dhanapal | Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- ===== CSS START ===== -->
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background: #f4f6f8;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #1e293b;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      padding: 50px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      color: #1e293b;
+      text-align: center;
+    }
+
+    .about, .skills, .projects, .contact {
+      background: white;
+      padding: 30px;
+      margin-bottom: 30px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    .skills ul {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 10px;
+      list-style: none;
+    }
+
+    .skills li {
+      background: #e2e8f0;
+      padding: 10px;
+      border-radius: 5px;
+      text-align: center;
+      font-weight: bold;
+    }
+
+    .project {
+      margin-bottom: 15px;
+    }
+
+    button {
+      padding: 10px 20px;
+      background: #1e293b;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #334155;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #1e293b;
+      color: white;
+    }
+  </style>
+  <!-- ===== CSS END ===== -->
+</head>
+
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header>
+    <h1>Dhanapal K</h1>
+    <p>Computer Science Student | Web Developer</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about">
+    <div class="about">
+      <h2>About Me</h2>
+      <p>
+        I am a motivated Computer Science student pursuing my Bachelor's degree.
+        I enjoy building websites and learning new technologies.
+        My goal is to become a skilled software developer.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section id="skills">
+    <div class="skills">
+      <h2>Skills</h2>
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Python</li>
+        <li>Java</li>
+        <li>C / C++</li>
+        <li>MySQL</li>
+        <li>Git</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects">
+    <div class="projects">
+      <h2>Projects</h2>
+
+      <div class="project">
+        <h3>Student Record Management System</h3>
+        <p>
+          A system to add, update, delete, and search student records using
+          Python and MySQL.
+        </p>
+      </div>
+
+      <button onclick="showMessage()">Click Me</button>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact">
+    <div class="contact">
+      <h2>Contact</h2>
+      <p>Email: dhanapalk1832006@gmail.com</p>
+      <p>Phone: +91 95976 37861</p>
+      <p>LinkedIn: linkedin.com</p>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>© 2026 Dhanapal K | Portfolio</p>
+  </footer>
+
+  <!-- ===== JAVASCRIPT START ===== -->
+  <script>
+    function showMessage() {
+      alert("Thank you for visiting my portfolio!");
+    }
+  </script>
+  <!-- ===== JAVASCRIPT END ===== -->
+
+</body>
+</html>
